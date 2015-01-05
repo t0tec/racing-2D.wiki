@@ -1,0 +1,1 @@
+We used MySQL because it was mandatory for out project. We were also supposed to use stored procedures but we didn't see the benefit of this in our application. 
