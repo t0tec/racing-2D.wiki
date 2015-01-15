@@ -12,7 +12,7 @@
 [Link](http://theopentutorials.com/tutorials/java-ee/how-to-configure-apache-tomcat-in-eclipse-ide/)
 
 ## Configure application
-You'll need to adjust the [datasource.properties](https://github.com/T0tec/racing-2D/blob/master/webapp/racing/racingConfig/src/main/resources/datasource.properties) file located in `racingConfig` so the application can connect to your database.
+You'll need to adjust the [datasource.properties](https://github.com/t0tec/racing-2D/blob/master/webapp/racing/racingConfig/src/main/resources/datasource.properties) file located in `racingConfig` so the application can connect to your database.
 
 Example: 
 for local use:
@@ -23,12 +23,12 @@ for local use:
 
 You can also easily configure to connect to which datasource you want:
 
-[Spring's ApllicationContext ](https://github.com/T0tec/racing-2D/blob/master/webapp/racing/racingConfig/src/main/resources/applicationContext.xml) to define the datasources
+[Spring's ApllicationContext ](https://github.com/t0tec/racing-2D/blob/master/webapp/racing/racingConfig/src/main/resources/applicationContext.xml) to define the datasources
 and
-[DaoFactory.java](https://github.com/T0tec/racing-2D/blob/master/webapp/racing/racingDomain/src/main/java/be/tiwi/vop/racing/DaoFactory.java) to which datasource you want to connect
+[DaoFactory.java](https://github.com/t0tec/racing-2D/blob/master/webapp/racing/racingDomain/src/main/java/be/tiwi/vop/racing/domain/DaoFactory.java) to which datasource you want to connect
 
 ## To fill database with data
-For now I have used [Perl script](https://github.com/T0tec/racing-2D/blob/master/scripts/db/resetdb.pl) to execute an SQL script to reset and recreate my database.
+For now I have used [Perl script](https://github.com/t0tec/racing-2D/blob/master/scripts/db/resetdb.pl) to execute an SQL script to reset and recreate my database.
 
 You 'll need to have Perl installed and the Perl modules `perl-dbi`,`perl-dbd-mysql` and `SQL::SplitStatments`. 
 To run the script you'll need to do change the configuration in the script. 
